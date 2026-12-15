@@ -12,7 +12,7 @@
 
 /* Begin PBXFileReference section */
 		9482529F2E8C2DA600A638A8 /* TCalc.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = TCalc.icon; sourceTree = "<group>"; };
-		948252A12E8C2DD900A638A8 /* TCalc.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = TCalc.app; path = "/Users/trentmorr/Documents/10-19 Personal/12 Creative/12.01 Development/TCalc/build/Debug/TCalc.app"; sourceTree = "<absolute>"; };
+		948252A12E8C2DD900A638A8 /* TCalc.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TCalc.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -39,6 +39,7 @@
 			children = (
 				94AE86052E78FF9800FC4BD6 /* TCalc */,
 				9482529F2E8C2DA600A638A8 /* TCalc.icon */,
+				948252A12E8C2DD900A638A8 /* TCalc.app */,
 			);
 			sourceTree = "<group>";
 		};
@@ -266,7 +267,7 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
@@ -315,7 +316,7 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
